@@ -37,6 +37,15 @@
       "glow": "glow_switch_grow_light_living_room.svg"
     },
     {
+      "entity": "switch.christmas_tree",
+      "name": "Christmas Tree",
+      "icon": "mdi:pine-tree",
+      "kind": "lamp",
+      "left": 76.94,
+      "top": 72.64,
+      "glow": "glow_switch_christmas_tree.svg"
+    },
+    {
       "entity": "media_player.billie_2",
       "name": "Billie",
       "icon": "mdi:speaker",

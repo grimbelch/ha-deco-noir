@@ -91,7 +91,7 @@ def apply_seasons(cfg):
     seasonal = [
       section(room('Living Room','Spring',0,[rows([
         ('switch.couch_lamp','Couch'),('switch.chez_lounge_lamp','Chez Lounge'),('switch.pappasan_lamp','Pappasan'),
-        ('switch.grow_light_living_room','Grow Light')]),
+        ('switch.grow_light_living_room','Grow Light'),('switch.christmas_tree','Christmas Tree')]),
         {'type':'media-control','entity':'media_player.billie_2'}])),
       section(room('Library','Summer',100/3,[rows([
         ('switch.fireplace_lamp','Fireplace lamp'),('switch.library_back_light', 'Back light'),

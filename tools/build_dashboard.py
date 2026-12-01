@@ -20,7 +20,7 @@ URL = os.environ.get("HA_URL", "ws://192.168.0.200/api/websocket")
 TOKEN = pathlib.Path(os.environ["HA_TOKEN_FILE"]).read_text().strip()
 DASH = "home-hub"
 THEME = None  # theme comes from each user's input_select.dashboard_theme_<name> (www/deco/theme-sync.js)
-ASSET_V = "14"  # bump to bust caches when SVGs change
+ASSET_V = "15"  # bump to bust caches when SVGs change
 P = "h2s_0938ac5b0600679"
 
 ws = websocket.create_connection(URL, timeout=60)
@@ -112,7 +112,7 @@ def section(*cards, span=1):
 
 
 LAMPS_ALL = ["switch.chez_lounge_lamp", "switch.couch_lamp", "switch.pappasan_lamp", "switch.grow_light_living_room",
-             "switch.fireplace_lamp", "switch.library_back_light",
+             "switch.christmas_tree", "switch.fireplace_lamp", "switch.library_back_light",
              "switch.fireplace_lights", "switch.painting_desk", "switch.grow_light_dining_room",
              "switch.coffee_light", "switch.dining_room_pendant", "switch.dining_room_torch"]
 SPEAKERS = ["media_player.billie_2", "media_player.library", "media_player.kitchen_speaker", "media_player.spotify"]
@@ -145,13 +145,15 @@ home = {
 
         # Main floor
         section(room("Living Room", "living",
-                     ["switch.couch_lamp", "switch.chez_lounge_lamp", "switch.pappasan_lamp", "switch.grow_light_living_room"],
+                     ["switch.couch_lamp", "switch.chez_lounge_lamp", "switch.pappasan_lamp", "switch.grow_light_living_room",
+                      "switch.christmas_tree"],
                      "var(--deco-gold)", ("media_player.billie_2", "Billie")),
                 tile("switch.couch_lamp", "Couch", "mdi:lamp-outline", 4),
                 tile("switch.chez_lounge_lamp", "Chez Lounge", "mdi:lamp-outline", 4),
                 tile("switch.pappasan_lamp", "Pappasan", "mdi:floor-lamp-outline", 4),
                 tile("switch.grow_light_living_room", "Grow Light", "mdi:sprout-outline", 6),
-                tile("media_player.billie_2", "Billie", "mdi:speaker", 6, "more-info"),
+                tile("switch.christmas_tree", "Christmas Tree", "mdi:pine-tree", 6),
+                tile("media_player.billie_2", "Billie", "mdi:speaker", 12, "more-info"),
                 span=2),
 
         section(room("Dining & Kitchen", "house", ["switch.grow_light_dining_room", "switch.coffee_light",

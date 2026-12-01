@@ -85,6 +85,7 @@ LIGHTS = [
     ("switch.chez_lounge_lamp", "lvl_main", 830, 530, 110),
     ("switch.pappasan_lamp", "lvl_main", 830, 612, 150),
     ("switch.grow_light_living_room", "lvl_main", 700, 612, 90),
+    ("switch.christmas_tree", "lvl_main", 765, 612, 150),
     ("switch.grow_light_dining_room", "lvl_main", 661, 718, 160),
     ("switch.dining_room_pendant", "lvl_main", 661, 678, 200),
     ("switch.dining_room_torch", "lvl_main", 708, 646, 170),
