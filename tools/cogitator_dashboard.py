@@ -7,7 +7,7 @@ HELPER = 'input_select.dashboard_theme'
 P = 'h2s_0938ac5b0600679'
 
 LIGHTS = ['switch.couch_lamp', 'switch.chez_lounge_lamp', 'switch.pappasan_lamp',
-          'switch.grow_light_living_room', 'switch.fireplace_lamp', 'switch.torch_light_back',
+          'switch.grow_light_living_room', 'switch.fireplace_lamp', 'switch.library_back_light',
           'switch.fireplace_lights', 'switch.grow_light_dining_room', 'switch.coffee_light',
           'switch.dining_room_pendant', 'switch.dining_room_torch', 'switch.painting_desk',
           'light.outdoor_dimmer_light_1', 'light.outdoor_dimmer_light_2']
@@ -60,7 +60,7 @@ def cogitator_card(scenes):
                       ('switch.dining_room_pendant', 'Pendant'), ('switch.dining_room_torch', 'Dining Torch')]),
                 {'type': 'media-control', 'entity': 'media_player.kitchen_speaker'}]},
             {'title': 'Library', 'cards': [
-                rows([('switch.fireplace_lamp', 'Fireplace lamp'), ('switch.torch_light_back', 'Torch back'),
+                rows([('switch.fireplace_lamp', 'Fireplace lamp'), ('switch.library_back_light', 'Back light'),
                       ('switch.fireplace_lights', 'Fireplace'), ('switch.billie_library', 'Billie + Library')]),
                 {'type': 'media-control', 'entity': 'media_player.library'}]},
             {'title': 'Craft Room', 'cards': [

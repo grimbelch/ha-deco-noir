@@ -201,7 +201,7 @@ MARKERS = {
     ],
     "lower": [
         ("switch.fireplace_lamp", "Fireplace lamp", "mdi:lamp", 925, 970, "lamp"),
-        ("switch.torch_light_back", "Torch back", "mdi:torch", 1045, 970, "lamp"),
+        ("switch.library_back_light", "Back light", "mdi:lightbulb-outline", 1045, 970, "lamp"),
         ("switch.fireplace_lights", "Fireplace", "mdi:fireplace", 925, 905, "lamp"),
         ("media_player.library", "Library", "mdi:speaker", 1045, 905, "speaker"),
         ("switch.painting_desk", "Painting desk", "mdi:palette", 985, 845, "lamp"),
@@ -232,7 +232,7 @@ GLOW_ROOMS = {
     "light.outdoor_dimmer_light_1": (PATIO, "255,205,140", 150),
     "light.outdoor_dimmer_light_2": (PATIO, "255,205,140", 150),
     "switch.fireplace_lamp": (LIBRARY, "255,170,80", 140),
-    "switch.torch_light_back": (LIBRARY, "255,170,80", 140),
+    "switch.library_back_light": (LIBRARY, "255,170,80", 140),
     "switch.fireplace_lights": (LIBRARY, "255,140,60", 150),
     "switch.painting_desk": (CRAFT, "255,214,160", 110),
 }

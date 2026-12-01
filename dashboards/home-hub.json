@@ -1471,7 +1471,7 @@
                     "switch.pappasan_lamp",
                     "switch.grow_light_living_room",
                     "switch.fireplace_lamp",
-                    "switch.torch_light_back",
+                    "switch.library_back_light",
                     "switch.fireplace_lights",
                     "switch.painting_desk",
                     "switch.grow_light_dining_room",
@@ -2034,7 +2034,7 @@
               "variables": {
                 "lamps": [
                   "switch.fireplace_lamp",
-                  "switch.torch_light_back",
+                  "switch.library_back_light",
                   "switch.fireplace_lights"
                 ],
                 "art_svg": "<svg viewBox=\"0 0 300 92\" preserveAspectRatio=\"xMaxYMax meet\" style=\"stroke:var(--deco-gold);fill:none;stroke-opacity:.5\"><path d=\"M200 92 V30 a40 40 0 0 1 80 0 V92\"/><path d=\"M212 92 V34 a28 28 0 0 1 56 0 V92\"/><path d=\"M240 6 V92\"/><path d=\"M212 50 H268 M212 68 H268\"/></svg>",
@@ -2067,9 +2067,9 @@
             {
               "type": "custom:button-card",
               "template": "deco_tile",
-              "entity": "switch.torch_light_back",
-              "name": "Torch back",
-              "icon": "mdi:torch",
+              "entity": "switch.library_back_light",
+              "name": "Back light",
+              "icon": "mdi:lightbulb-outline",
               "grid_options": {
                 "columns": 6,
                 "rows": 2
@@ -2657,7 +2657,7 @@
                         "switch.pappasan_lamp",
                         "switch.grow_light_living_room",
                         "switch.fireplace_lamp",
-                        "switch.torch_light_back",
+                        "switch.library_back_light",
                         "switch.fireplace_lights",
                         "switch.painting_desk",
                         "switch.grow_light_dining_room",
@@ -2738,8 +2738,8 @@
                           "name": "Fireplace lamp"
                         },
                         {
-                          "entity": "switch.torch_light_back",
-                          "name": "Torch back"
+                          "entity": "switch.library_back_light",
+                          "name": "Back light"
                         },
                         {
                           "entity": "switch.fireplace_lights",
@@ -3396,7 +3396,7 @@
                         "switch.pappasan_lamp",
                         "switch.grow_light_living_room",
                         "switch.fireplace_lamp",
-                        "switch.torch_light_back",
+                        "switch.library_back_light",
                         "switch.fireplace_lights",
                         "switch.painting_desk",
                         "switch.grow_light_dining_room",
@@ -3439,7 +3439,7 @@
                     "switch.pappasan_lamp",
                     "switch.grow_light_living_room",
                     "switch.fireplace_lamp",
-                    "switch.torch_light_back",
+                    "switch.library_back_light",
                     "switch.fireplace_lights",
                     "switch.grow_light_dining_room",
                     "switch.coffee_light",
@@ -3567,8 +3567,8 @@
                           "name": "Fireplace lamp"
                         },
                         {
-                          "entity": "switch.torch_light_back",
-                          "name": "Torch back"
+                          "entity": "switch.library_back_light",
+                          "name": "Back light"
                         },
                         {
                           "entity": "switch.fireplace_lights",
@@ -3757,14 +3757,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_main.svg?v=13",
+              "image": "/local/deco/floor_main.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.couch_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_switch_couch_lamp.svg?v=13"
+                    "img": "/local/deco/glow_switch_couch_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3783,7 +3783,7 @@
                   "template": "deco_glow",
                   "entity": "switch.chez_lounge_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_switch_chez_lounge_lamp.svg?v=13"
+                    "img": "/local/deco/glow_switch_chez_lounge_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3802,7 +3802,7 @@
                   "template": "deco_glow",
                   "entity": "switch.pappasan_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_switch_pappasan_lamp.svg?v=13"
+                    "img": "/local/deco/glow_switch_pappasan_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3821,7 +3821,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_living_room",
                   "variables": {
-                    "img": "/local/deco/glow_switch_grow_light_living_room.svg?v=13"
+                    "img": "/local/deco/glow_switch_grow_light_living_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3840,7 +3840,7 @@
                   "template": "deco_glow",
                   "entity": "switch.coffee_light",
                   "variables": {
-                    "img": "/local/deco/glow_switch_coffee_light.svg?v=13"
+                    "img": "/local/deco/glow_switch_coffee_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3859,7 +3859,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_dining_room",
                   "variables": {
-                    "img": "/local/deco/glow_switch_grow_light_dining_room.svg?v=13"
+                    "img": "/local/deco/glow_switch_grow_light_dining_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3878,7 +3878,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_pendant",
                   "variables": {
-                    "img": "/local/deco/glow_switch_dining_room_pendant.svg?v=13"
+                    "img": "/local/deco/glow_switch_dining_room_pendant.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3897,7 +3897,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_torch",
                   "variables": {
-                    "img": "/local/deco/glow_switch_dining_room_torch.svg?v=13"
+                    "img": "/local/deco/glow_switch_dining_room_torch.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3916,7 +3916,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_1",
                   "variables": {
-                    "img": "/local/deco/glow_light_outdoor_dimmer_light_1.svg?v=13"
+                    "img": "/local/deco/glow_light_outdoor_dimmer_light_1.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -3935,7 +3935,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_2",
                   "variables": {
-                    "img": "/local/deco/glow_light_outdoor_dimmer_light_2.svg?v=13"
+                    "img": "/local/deco/glow_light_outdoor_dimmer_light_2.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4178,14 +4178,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_main_cog.svg?v=13",
+              "image": "/local/deco/floor_main_cog.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.couch_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_couch_lamp.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_couch_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4204,7 +4204,7 @@
                   "template": "deco_glow",
                   "entity": "switch.chez_lounge_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_chez_lounge_lamp.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_chez_lounge_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4223,7 +4223,7 @@
                   "template": "deco_glow",
                   "entity": "switch.pappasan_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_pappasan_lamp.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_pappasan_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4242,7 +4242,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_living_room",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_grow_light_living_room.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_grow_light_living_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4261,7 +4261,7 @@
                   "template": "deco_glow",
                   "entity": "switch.coffee_light",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_coffee_light.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_coffee_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4280,7 +4280,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_dining_room",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_grow_light_dining_room.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_grow_light_dining_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4299,7 +4299,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_pendant",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_dining_room_pendant.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_dining_room_pendant.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4318,7 +4318,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_torch",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_dining_room_torch.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_dining_room_torch.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4337,7 +4337,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_1",
                   "variables": {
-                    "img": "/local/deco/glow_cog_light_outdoor_dimmer_light_1.svg?v=13"
+                    "img": "/local/deco/glow_cog_light_outdoor_dimmer_light_1.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4356,7 +4356,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_2",
                   "variables": {
-                    "img": "/local/deco/glow_cog_light_outdoor_dimmer_light_2.svg?v=13"
+                    "img": "/local/deco/glow_cog_light_outdoor_dimmer_light_2.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4584,14 +4584,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_main_sea.svg?v=13",
+              "image": "/local/deco/floor_main_sea.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.couch_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_couch_lamp.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_couch_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4610,7 +4610,7 @@
                   "template": "deco_glow",
                   "entity": "switch.chez_lounge_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_chez_lounge_lamp.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_chez_lounge_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4629,7 +4629,7 @@
                   "template": "deco_glow",
                   "entity": "switch.pappasan_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_pappasan_lamp.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_pappasan_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4648,7 +4648,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_living_room",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_grow_light_living_room.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_grow_light_living_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4667,7 +4667,7 @@
                   "template": "deco_glow",
                   "entity": "switch.coffee_light",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_coffee_light.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_coffee_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4686,7 +4686,7 @@
                   "template": "deco_glow",
                   "entity": "switch.grow_light_dining_room",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_grow_light_dining_room.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_grow_light_dining_room.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4705,7 +4705,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_pendant",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_dining_room_pendant.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_dining_room_pendant.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4724,7 +4724,7 @@
                   "template": "deco_glow",
                   "entity": "switch.dining_room_torch",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_dining_room_torch.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_dining_room_torch.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4743,7 +4743,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_1",
                   "variables": {
-                    "img": "/local/deco/glow_sea_light_outdoor_dimmer_light_1.svg?v=13"
+                    "img": "/local/deco/glow_sea_light_outdoor_dimmer_light_1.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -4762,7 +4762,7 @@
                   "template": "deco_glow",
                   "entity": "light.outdoor_dimmer_light_2",
                   "variables": {
-                    "img": "/local/deco/glow_sea_light_outdoor_dimmer_light_2.svg?v=13"
+                    "img": "/local/deco/glow_sea_light_outdoor_dimmer_light_2.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5006,7 +5006,7 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_upper.svg?v=13",
+              "image": "/local/deco/floor_upper.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
@@ -5099,7 +5099,7 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_upper_cog.svg?v=13",
+              "image": "/local/deco/floor_upper_cog.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
@@ -5177,7 +5177,7 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_upper_sea.svg?v=13",
+              "image": "/local/deco/floor_upper_sea.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
@@ -5265,14 +5265,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_lower.svg?v=13",
+              "image": "/local/deco/floor_lower.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_switch_fireplace_lamp.svg?v=13"
+                    "img": "/local/deco/glow_switch_fireplace_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5289,9 +5289,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
-                  "entity": "switch.torch_light_back",
+                  "entity": "switch.library_back_light",
                   "variables": {
-                    "img": "/local/deco/glow_switch_torch_light_back.svg?v=13"
+                    "img": "/local/deco/glow_switch_library_back_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5310,7 +5310,7 @@
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lights",
                   "variables": {
-                    "img": "/local/deco/glow_switch_fireplace_lights.svg?v=13"
+                    "img": "/local/deco/glow_switch_fireplace_lights.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5329,7 +5329,7 @@
                   "template": "deco_glow",
                   "entity": "switch.painting_desk",
                   "variables": {
-                    "img": "/local/deco/glow_switch_painting_desk.svg?v=13"
+                    "img": "/local/deco/glow_switch_painting_desk.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5357,9 +5357,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_marker",
-                  "entity": "switch.torch_light_back",
-                  "name": "Torch back",
-                  "icon": "mdi:torch",
+                  "entity": "switch.library_back_light",
+                  "name": "Back light",
+                  "icon": "mdi:lightbulb-outline",
                   "style": {
                     "left": "85.43%",
                     "top": "83.22%"
@@ -5520,14 +5520,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_lower_cog.svg?v=13",
+              "image": "/local/deco/floor_lower_cog.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_fireplace_lamp.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_fireplace_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5544,9 +5544,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
-                  "entity": "switch.torch_light_back",
+                  "entity": "switch.library_back_light",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_torch_light_back.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_library_back_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5565,7 +5565,7 @@
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lights",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_fireplace_lights.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_fireplace_lights.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5584,7 +5584,7 @@
                   "template": "deco_glow",
                   "entity": "switch.painting_desk",
                   "variables": {
-                    "img": "/local/deco/glow_cog_switch_painting_desk.svg?v=13"
+                    "img": "/local/deco/glow_cog_switch_painting_desk.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5612,9 +5612,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_marker",
-                  "entity": "switch.torch_light_back",
-                  "name": "Torch back",
-                  "icon": "mdi:torch",
+                  "entity": "switch.library_back_light",
+                  "name": "Back light",
+                  "icon": "mdi:lightbulb-outline",
                   "style": {
                     "left": "85.43%",
                     "top": "83.22%"
@@ -5760,14 +5760,14 @@
             },
             {
               "type": "picture-elements",
-              "image": "/local/deco/floor_lower_sea.svg?v=13",
+              "image": "/local/deco/floor_lower_sea.svg?v=14",
               "elements": [
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lamp",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_fireplace_lamp.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_fireplace_lamp.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5784,9 +5784,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_glow",
-                  "entity": "switch.torch_light_back",
+                  "entity": "switch.library_back_light",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_torch_light_back.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_library_back_light.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5805,7 +5805,7 @@
                   "template": "deco_glow",
                   "entity": "switch.fireplace_lights",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_fireplace_lights.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_fireplace_lights.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5824,7 +5824,7 @@
                   "template": "deco_glow",
                   "entity": "switch.painting_desk",
                   "variables": {
-                    "img": "/local/deco/glow_sea_switch_painting_desk.svg?v=13"
+                    "img": "/local/deco/glow_sea_switch_painting_desk.svg?v=14"
                   },
                   "style": {
                     "left": "0",
@@ -5852,9 +5852,9 @@
                 {
                   "type": "custom:button-card",
                   "template": "deco_marker",
-                  "entity": "switch.torch_light_back",
-                  "name": "Torch back",
-                  "icon": "mdi:torch",
+                  "entity": "switch.library_back_light",
+                  "name": "Back light",
+                  "icon": "mdi:lightbulb-outline",
                   "style": {
                     "left": "85.43%",
                     "top": "83.22%"

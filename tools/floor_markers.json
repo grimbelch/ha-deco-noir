@@ -138,13 +138,13 @@
       "glow": "glow_switch_fireplace_lamp.svg"
     },
     {
-      "entity": "switch.torch_light_back",
-      "name": "Torch back",
-      "icon": "mdi:torch",
+      "entity": "switch.library_back_light",
+      "name": "Back light",
+      "icon": "mdi:lightbulb-outline",
       "kind": "lamp",
       "left": 85.43,
       "top": 83.22,
-      "glow": "glow_switch_torch_light_back.svg"
+      "glow": "glow_switch_library_back_light.svg"
     },
     {
       "entity": "switch.fireplace_lights",

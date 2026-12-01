@@ -92,7 +92,7 @@ LIGHTS = [
     ("light.outdoor_dimmer_light_1", "lvl_main", 585, 345, 220),
     ("light.outdoor_dimmer_light_2", "lvl_main", 690, 345, 220),
     ("switch.fireplace_lamp", "lvl_lower", 925, 970, 150),
-    ("switch.torch_light_back", "lvl_lower", 1045, 970, 150),
+    ("switch.library_back_light", "lvl_lower", 1045, 970, 150),
     ("switch.fireplace_lights", "lvl_lower", 925, 905, 100),
     ("switch.painting_desk", "lvl_lower", 985, 845, 110),
 ]

@@ -94,7 +94,7 @@ def apply_seasons(cfg):
         ('switch.grow_light_living_room','Grow Light')]),
         {'type':'media-control','entity':'media_player.billie_2'}])),
       section(room('Library','Summer',100/3,[rows([
-        ('switch.fireplace_lamp','Fireplace lamp'),('switch.torch_light_back','Torch back'),
+        ('switch.fireplace_lamp','Fireplace lamp'),('switch.library_back_light', 'Back light'),
         ('switch.fireplace_lights','Fireplace'),('switch.billie_library','Billie + Library')]),{'type':'media-control','entity':'media_player.library'}])),
       section(room('Outside','Autumn',200/3,[rows([
         ('light.outdoor_dimmer_light_1','Outdoor 1'),('light.outdoor_dimmer_light_2','Outdoor 2'),

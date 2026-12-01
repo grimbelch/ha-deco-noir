@@ -20,7 +20,7 @@ URL = os.environ.get("HA_URL", "ws://192.168.0.200/api/websocket")
 TOKEN = pathlib.Path(os.environ["HA_TOKEN_FILE"]).read_text().strip()
 DASH = "home-hub"
 THEME = None  # theme comes from each user's input_select.dashboard_theme_<name> (www/deco/theme-sync.js)
-ASSET_V = "13"  # bump to bust caches when SVGs change
+ASSET_V = "14"  # bump to bust caches when SVGs change
 P = "h2s_0938ac5b0600679"
 
 ws = websocket.create_connection(URL, timeout=60)
@@ -112,7 +112,7 @@ def section(*cards, span=1):
 
 
 LAMPS_ALL = ["switch.chez_lounge_lamp", "switch.couch_lamp", "switch.pappasan_lamp", "switch.grow_light_living_room",
-             "switch.fireplace_lamp", "switch.torch_light_back",
+             "switch.fireplace_lamp", "switch.library_back_light",
              "switch.fireplace_lights", "switch.painting_desk", "switch.grow_light_dining_room",
              "switch.coffee_light", "switch.dining_room_pendant", "switch.dining_room_torch"]
 SPEAKERS = ["media_player.billie_2", "media_player.library", "media_player.kitchen_speaker", "media_player.spotify"]
@@ -165,10 +165,10 @@ home = {
 
         # Lower floor
         section(room("Library", "library",
-                     ["switch.fireplace_lamp", "switch.torch_light_back", "switch.fireplace_lights"],
+                     ["switch.fireplace_lamp", "switch.library_back_light", "switch.fireplace_lights"],
                      "var(--deco-sapphire)", ("media_player.library", "Speaker")),
                 tile("switch.fireplace_lamp", "Fireplace lamp", "mdi:lamp-outline"),
-                tile("switch.torch_light_back", "Torch back", "mdi:torch"),
+                tile("switch.library_back_light", "Back light", "mdi:lightbulb-outline"),
                 tile("switch.fireplace_lights", "Fireplace", "mdi:fireplace"),
                 tile("switch.billie_library", "Billie + Library", "mdi:speaker-multiple"),
                 tile("media_player.library", "Speaker", "mdi:speaker", 12, "more-info")),
